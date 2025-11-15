@@ -101,11 +101,11 @@ cd Responsive Tic Tac Toe Game HTML CSS JavaScript
 
 ## 🧠 How to Play the game
 
-**1️⃣ Start:**- Player X begins.
-**2️⃣ Turn Indicator:**- Game shows whose turn it is
-**3️⃣ Click to Play**- Tap any empty cell to place an X or O
-**4️⃣ Winning**- First to align 3 symbols (horizontally, vertically or diagonally) wins
-**5️⃣ Restart**- Click "Restart" at any time to reset the grid
+- **1️⃣ Start:**- Player X begins.
+- **2️⃣ Turn Indicator:**- Game shows whose turn it is
+- **3️⃣ Click to Play**- Tap any empty cell to place an X or O
+- **4️⃣ Winning**- First to align 3 symbols (horizontally, vertically or diagonally) wins
+- **5️⃣ Restart**- Click "Restart" at any time to reset the grid
 
 ---
 
