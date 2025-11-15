@@ -1,0 +1,196 @@
+/* Dark Night Mode Background */
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364);
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Main Game Container */
+.game-container {
+  text-align: center;
+  background: rgba(20, 20, 30, 0.9);
+  padding: 25px 35px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.15);
+  border: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+h1 {
+  color: #00ffff;
+  text-shadow: 0 0 12px #00ffff;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+/* Player Info */
+#playerInfo {
+  margin-bottom: 15px;
+}
+
+#status {
+  font-weight: bold;
+  color: #00e0ff;
+  margin-bottom: 6px;
+  font-size: 18px;
+  text-shadow: 0 0 8px rgba(0, 255, 255, 0.4);
+}
+
+#nextPlayer {
+  color: #bbb;
+  font-size: 14px;
+}
+
+/* Tic Tac Toe Board */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+  margin: 0 auto 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 8px;
+}
+
+/* All Cells on the Board */
+.cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #1a1a2e, #16213e);
+  font-size: 38px;
+  font-weight: 600;
+  color: #00ffff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: inset 0 0 8px rgba(0, 255, 255, 0.2);
+}
+
+.cell:hover {
+  background: linear-gradient(145deg, #0f3460, #16213e);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+/* Winning Cell Highlight*/
+.cell.win {
+  background: linear-gradient(145deg, #00ffff, #0077ff);
+  color: #0b0b0b;
+  box-shadow: 0 0 20px #00ffff, 0 0 40px #0077ff;
+}
+
+/* Restart Button */
+button {
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #0077ff, #00ffff);
+  border: none;
+  color: #0f0f0f;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00ffff, #0077ff);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+}
+
+
+/* Responsive Styles */
+/* 320px and below */
+@media (max-width: 320px) {
+  body{
+    padding: 0px;
+  }
+  .game-container {
+    padding: 12px;
+    width: 94%;
+  }
+
+  h1 {
+    font-size: 18px;
+  }
+
+  .board {
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+    gap: 6px;
+    padding: 4px;
+  }
+
+  .cell {
+    font-size: 26px;
+  }
+}
+
+/* 360px */
+@media (max-width: 360px) {
+  .board {
+    grid-template-columns: repeat(3, 85px);
+    grid-template-rows: repeat(3, 85px);
+  }
+
+  .cell {
+    font-size: 28px;
+  }
+}
+
+/* 480px */
+@media (max-width: 480px) {
+  .game-container {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .board {
+    grid-template-columns: repeat(3, 95px);
+    grid-template-rows: repeat(3, 95px);
+  }
+
+  .cell {
+    font-size: 32px;
+  }
+}
+
+/* 720px */
+@media (max-width: 720px) {
+  .game-container {
+    max-width: 420px;
+  }
+
+  .board {
+    gap: 8px;
+  }
+}
+
+/* 900px */
+@media (max-width: 900px) {
+  .cell {
+    font-size: 34px;
+  }
+}
+
+/* 1024px and above */
+@media (min-width: 1024px) {
+  .board {
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(3, 120px);
+  }
+
+  .cell {
+    font-size: 40px;
+  }
+}
